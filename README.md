@@ -1,20 +1,22 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# AI Crypto Analyzer
 
-# Run and deploy your AI Studio app
+This is an AI-powered cryptocurrency analysis tool built around Google's Gemini 3 Pro model. It is designed to evaluate market conditions, analyze token metrics, and provide clear, data-driven insights on crypto assets.
 
-This contains everything you need to run your app locally.
+## What it does
 
-View your app in AI Studio: https://ai.studio/apps/drive/18GGWyXC3wJV3G-mx_5wOzebktoSpTPri
+Cryptocurrency markets move fast and rely heavily on sentiment and technical data. This tool connects to the Gemini 3 Pro API to process complex market variables and output simple, readable analysis. 
 
-## Run Locally
+Instead of manually checking charts, news feeds, and Twitter sentiment, you can pass the data into this analyzer, and Gemini will break down the current market structure and potential trends for you.
 
-**Prerequisites:**  Node.js
+## Features
 
+* Powered by Gemini 3 Pro for advanced reasoning and contextual market analysis.
+* Processes cryptocurrency metrics into readable insights.
+* Lightweight and easy to integrate into existing trading setups, bots, or personal dashboards.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Setup and Installation
+
+1. Clone this repository to your local machine:
+   ```bash
+   git clone https://github.com/abdulsalam-create/Ai_crypt_analyser.git
+   cd Ai_crypt_analyser
